@@ -3,6 +3,9 @@
 Code and data for the manuscript *Rare jams of random sequential adsorption order at both ends: large deviations of the
 random greedy independent set on the square lattice* (T. Rojas, in preparation for J. Stat. Mech.: Theory Exp.).
 
+Archived on Zenodo: v1.0.0, [10.5281/zenodo.25544406](https://doi.org/10.5281/zenodo.25544406) (cited in the paper);
+[10.5281/zenodo.25544405](https://doi.org/10.5281/zenodo.25544405) always resolves to the latest version.
+
 Random sequential adsorption with nearest-neighbour exclusion on the L × L square torus is the random greedy maximal
 independent set of the lattice. The rate function of its jamming density is computed over the whole support [1/5, 1/2]
 with Markov-chain Monte Carlo over the deposition priorities (exact incremental update of the greedy jam, exponential

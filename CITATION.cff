@@ -7,6 +7,7 @@ authors:
     affiliation: "Centro de Investigación en Ciencia e Ingeniería de Materiales (CICIMA) and Sede de Occidente, Universidad de Costa Rica"
     orcid: "https://orcid.org/0000-0001-5745-4255"
 version: 1.0.0
+doi: 10.5281/zenodo.25544406
 license: MIT
 repository-code: "https://github.com/tomas0821/rsa-rare-jams"
 keywords:
