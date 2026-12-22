@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archive and the accompanying paper."
+title: "Rare jams of random sequential adsorption on the square lattice: code and data"
+authors:
+  - family-names: Rojas
+    given-names: Tomas
+    affiliation: "Centro de Investigación en Ciencia e Ingeniería de Materiales (CICIMA) and Sede de Occidente, Universidad de Costa Rica"
+    orcid: "https://orcid.org/0000-0001-5745-4255"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/tomas0821/rsa-rare-jams"
+keywords:
+  - random sequential adsorption
+  - large deviations
+  - jamming
+  - maximal independent sets
+  - hard-core model
+  - Monte Carlo

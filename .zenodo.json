@@ -1,0 +1,22 @@
+{
+  "title": "Rare jams of random sequential adsorption on the square lattice: code and data",
+  "upload_type": "software",
+  "description": "<p>Code and data for the large deviations of the jamming density of random sequential adsorption with nearest-neighbour exclusion on the square lattice (the random greedy maximal independent set), over the whole support from 1/5 to 1/2. Includes the tilted Markov-chain Monte Carlo samplers over the deposition priorities, umbrella sampling and reweighting, a window heat bath and a transfer matrix for the flat (Edwards) measure on the same jams, runs for straight rods, exact tests, run scripts, analysis and figure scripts, and the production time series. Code under MIT; data and figures under CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Rojas, Tomas",
+      "affiliation": "Centro de Investigación en Ciencia e Ingeniería de Materiales (CICIMA) and Sede de Occidente, Universidad de Costa Rica",
+      "orcid": "0000-0001-5745-4255"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "random sequential adsorption",
+    "large deviations",
+    "jamming",
+    "maximal independent sets",
+    "hard-core model",
+    "Edwards measure",
+    "Monte Carlo"
+  ]
+}

@@ -1,0 +1,4 @@
+# W=22: 4194305 states, 67209489 transitions, built in 1132.2s
+mu=+1.69800 p=0.8568336628 rho=nan xi_pi=27.06573 W/(2pi xi_pi)=0.12937 xi_0=3.50844
+mu=+1.70100 p=0.8582113382 rho=nan xi_pi=27.94943 W/(2pi xi_pi)=0.12528 xi_0=3.50858
+mu=+1.70400 p=0.8595910108 rho=nan xi_pi=28.86878 W/(2pi xi_pi)=0.12129 xi_0=3.50780

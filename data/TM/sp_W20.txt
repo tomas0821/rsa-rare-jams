@@ -1,0 +1,26 @@
+# W=20: 1048577 states, 13059384 transitions, built in 185.8s
+mu=-3.30000 p=-0.6599441358 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=10629.01670
+mu=-3.27500 p=-0.6549366116 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=8474.60671
+mu=-3.25000 p=-0.6499278387 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=6697.62553
+mu=-3.22500 p=-0.6449175334 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=5240.35678
+mu=-3.20000 p=-0.6399053162 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=4052.97496
+mu=-3.17500 p=-0.6348906639 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=3092.56252
+mu=-3.15000 p=-0.6298728287 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=2322.24316
+mu=-3.12500 p=-0.6248506941 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=1710.42005
+mu=-3.10000 p=-0.6198224998 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=1230.11075
+mu=-3.07500 p=-0.6147852821 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=858.37577
+mu=-3.05000 p=-0.6097336283 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=575.84852
+mu=-3.02500 p=-0.6046566432 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=366.40101
+mu=-3.00000 p=-0.5995300106 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=217.03138
+mu=-2.97500 p=-0.5942969832 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=117.96562
+mu=-2.95000 p=-0.5888555076 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=61.21002
+mu=-2.92500 p=-0.5831556217 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=34.33137
+mu=-2.90000 p=-0.5772803699 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=22.17274
+mu=-2.87500 p=-0.5713167072 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=16.03006
+mu=-2.85000 p=-0.5653062426 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=12.50953
+mu=-2.82500 p=-0.5592667265 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=10.29791
+mu=-2.80000 p=-0.5532063046 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=8.82621
+mu=-2.77500 p=-0.5471290898 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=7.81487
+mu=-2.75000 p=-0.5410373336 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=7.10482
+mu=-2.72500 p=-0.5349323452 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=6.59124
+mu=-2.70000 p=-0.5288149180 rho=nan xi_pi=nan W/(2pi xi_pi)=nan xi_0=6.20214
