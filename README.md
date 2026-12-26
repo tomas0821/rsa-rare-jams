@@ -1,7 +1,7 @@
 # Rare jams of random sequential adsorption on the square lattice: code and data
 
 Code and data for the manuscript *Rare jams of random sequential adsorption order at both ends: large deviations of the
-random greedy independent set on the square lattice* (T. Rojas, in preparation).
+random greedy independent set on the square lattice* (T. Rojas, submitted).
 
 Archived on Zenodo: v1.0.0, [10.5281/zenodo.25544406](https://doi.org/10.5281/zenodo.25544406) (cited in the paper);
 [10.5281/zenodo.25544405](https://doi.org/10.5281/zenodo.25544405) always resolves to the latest version.
